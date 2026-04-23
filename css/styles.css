@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: linear-gradient(to right, #6f4e37, #c49a6c);
+    color: white;
+}
+
+.nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background: linear-gradient(to right, #d7ccc8, #a1887f);
+}
+
+.hero img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.hero-text {
+    max-width: 400px;
+}
+
+.hero button {
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.beneficios {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    background: linear-gradient(to right, #a1887f, #6d4c41);
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    background: linear-gradient(to right, #bcaaa4, #8d6e63);
+}
+
+.producto img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+.cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    background: linear-gradient(to right, #5d4037, #3e2723);
+    color: white;
+}
+
+.cta button {
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to right, #3e2723, #1b1b1b);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .beneficios, .productos {
+        flex-direction: column;
+        align-items: center;
+    }
+}
